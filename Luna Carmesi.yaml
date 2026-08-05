@@ -1,0 +1,29 @@
+name: Luna Carmesi
+accent:
+  left: '#FF3B1F'
+  right: '#8E0909'
+cursor: '#FF4D32'
+background:
+  top: '#300303'
+  bottom: '#030101'
+foreground: '#F5E9E5'
+details: darker
+terminal_colors:
+  normal:
+    black: '#241010'
+    red: '#E52B18'
+    green: '#9FCB6C'
+    yellow: '#F0B45B'
+    blue: '#C83A28'
+    magenta: '#D94C2C'
+    cyan: '#D77C5B'
+    white: '#EBDCD8'
+  bright:
+    black: '#653434'
+    red: '#FF593D'
+    green: '#B9E285'
+    yellow: '#FFD27A'
+    blue: '#F16A45'
+    magenta: '#FF8058'
+    cyan: '#F3A07B'
+    white: '#FFF8F5'
