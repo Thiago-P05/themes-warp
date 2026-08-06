@@ -1,0 +1,30 @@
+name: Agujero Negro Horizonte
+accent:
+  left: '#E28C69'
+  right: '#FFF0E8'
+cursor: '#FFE2D1'
+background: '#070B0D'
+foreground: '#F4F5F7'
+details: darker
+background_image:
+  path: Agujero-Negro-Horizonte.jpg
+  opacity: 24
+terminal_colors:
+  normal:
+    black: '#111519'
+    red: '#E07962'
+    green: '#8ABD88'
+    yellow: '#E4BD78'
+    blue: '#91ABDE'
+    magenta: '#C79ECC'
+    cyan: '#89C9D1'
+    white: '#DDE4E8'
+  bright:
+    black: '#68737A'
+    red: '#FF9B83'
+    green: '#B1E2AA'
+    yellow: '#FFE09A'
+    blue: '#B8D0FF'
+    magenta: '#E8C0ED'
+    cyan: '#B1EBEF'
+    white: '#FFFFFF'

@@ -1,0 +1,30 @@
+name: Agujero Negro Vertical
+accent:
+  left: '#D8784F'
+  right: '#F2D2B8'
+cursor: '#F2D2B8'
+background: '#050509'
+foreground: '#F2F4F7'
+details: darker
+background_image:
+  path: Agujero-Negro-Vertical.jpg
+  opacity: 26
+terminal_colors:
+  normal:
+    black: '#101116'
+    red: '#DD735D'
+    green: '#8BBC84'
+    yellow: '#DCB86B'
+    blue: '#8BA9E6'
+    magenta: '#C49ACF'
+    cyan: '#88CBD3'
+    white: '#DBE2E9'
+  bright:
+    black: '#616A77'
+    red: '#FF9278'
+    green: '#AFE3A2'
+    yellow: '#FFDC83'
+    blue: '#B2CCFF'
+    magenta: '#E4B9EB'
+    cyan: '#ACEAF0'
+    white: '#FFFFFF'

@@ -1,0 +1,30 @@
+name: Malvinas
+accent:
+  left: '#79B7E5'
+  right: '#DCEEF8'
+cursor: '#DCEEF8'
+background: '#0C2338'
+foreground: '#F2F7FB'
+details: darker
+background_image:
+  path: Malvinas-Satelital.jpg
+  opacity: 32
+terminal_colors:
+  normal:
+    black: '#102438'
+    red: '#D26A5C'
+    green: '#78B998'
+    yellow: '#D6B968'
+    blue: '#76B5E3'
+    magenta: '#B29ACD'
+    cyan: '#79C6D1'
+    white: '#DCE8EF'
+  bright:
+    black: '#55768C'
+    red: '#F58B7B'
+    green: '#9BDBB5'
+    yellow: '#F8D987'
+    blue: '#9DD1F4'
+    magenta: '#D8BDE9'
+    cyan: '#A3E5E9'
+    white: '#FFFFFF'

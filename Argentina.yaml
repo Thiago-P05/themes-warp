@@ -1,0 +1,30 @@
+name: Argentina
+accent:
+  left: '#74ACDF'
+  right: '#F6B40E'
+cursor: '#C8870B'
+background: '#0B1118'
+foreground: '#F0F5F8'
+details: darker
+background_image:
+  path: Argentina.jpg
+  opacity: 10
+terminal_colors:
+  normal:
+    black: '#101A23'
+    red: '#D9574C'
+    green: '#79B48A'
+    yellow: '#E4B943'
+    blue: '#72B4E4'
+    magenta: '#C58CC2'
+    cyan: '#79C6D1'
+    white: '#DCE7ED'
+  bright:
+    black: '#526B7E'
+    red: '#FF7768'
+    green: '#9AD6A9'
+    yellow: '#FFD86B'
+    blue: '#9DD5FC'
+    magenta: '#E7AFE1'
+    cyan: '#A4E7EC'
+    white: '#FFFFFF'

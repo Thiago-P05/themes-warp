@@ -1,0 +1,30 @@
+name: Los 12 Apostoles
+accent:
+  left: '#B98042'
+  right: '#E7C98C'
+cursor: '#E7C98C'
+background: '#1A110D'
+foreground: '#FFF5E6'
+details: darker
+background_image:
+  path: Los-12-Apostoles.jpg
+  opacity: 25
+terminal_colors:
+  normal:
+    black: '#221913'
+    red: '#C96950'
+    green: '#91AB72'
+    yellow: '#CDA45A'
+    blue: '#819CB8'
+    magenta: '#B991A5'
+    cyan: '#80B6B5'
+    white: '#E8DDCD'
+  bright:
+    black: '#736050'
+    red: '#EE8D70'
+    green: '#B5D692'
+    yellow: '#F3D27F'
+    blue: '#A8C6E3'
+    magenta: '#DDB5CC'
+    cyan: '#A5D9D4'
+    white: '#FFF9F0'
